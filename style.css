@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.demo {
+    width: 300px;
+}
+
+.box {
+    width: 250px;
+    height: 250px;
+    border: 2px solid black;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    background: rgb(12, 12, 12);
+}
+
+.ball {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    left: 100px;
+}
+
+.css-ball {
+    background: red;
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+.js-ball {
+    background: blue;
+    top: 0;
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(180px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
